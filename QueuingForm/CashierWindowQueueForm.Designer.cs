@@ -36,7 +36,7 @@
             // btnRefresh
             // 
             this.btnRefresh.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnRefresh.Location = new System.Drawing.Point(28, 34);
+            this.btnRefresh.Location = new System.Drawing.Point(32, 238);
             this.btnRefresh.Name = "btnRefresh";
             this.btnRefresh.Size = new System.Drawing.Size(133, 33);
             this.btnRefresh.TabIndex = 0;
@@ -47,7 +47,7 @@
             // btnNext
             // 
             this.btnNext.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnNext.Location = new System.Drawing.Point(28, 73);
+            this.btnNext.Location = new System.Drawing.Point(284, 238);
             this.btnNext.Name = "btnNext";
             this.btnNext.Size = new System.Drawing.Size(133, 33);
             this.btnNext.TabIndex = 1;
@@ -57,18 +57,21 @@
             // 
             // listCashierQueue
             // 
+            this.listCashierQueue.BackColor = System.Drawing.Color.Yellow;
             this.listCashierQueue.Font = new System.Drawing.Font("Microsoft Sans Serif", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.listCashierQueue.ForeColor = System.Drawing.Color.Red;
             this.listCashierQueue.FormattingEnabled = true;
             this.listCashierQueue.ItemHeight = 20;
-            this.listCashierQueue.Location = new System.Drawing.Point(187, 34);
+            this.listCashierQueue.Location = new System.Drawing.Point(113, 33);
             this.listCashierQueue.Name = "listCashierQueue";
-            this.listCashierQueue.Size = new System.Drawing.Size(258, 244);
+            this.listCashierQueue.Size = new System.Drawing.Size(234, 184);
             this.listCashierQueue.TabIndex = 2;
             // 
             // CashierWindowQueue
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.ClientSize = new System.Drawing.Size(457, 292);
             this.Controls.Add(this.listCashierQueue);
             this.Controls.Add(this.btnNext);

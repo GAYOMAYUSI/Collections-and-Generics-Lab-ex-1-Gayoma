@@ -48,14 +48,15 @@
             this.lblCustomerView.Font = new System.Drawing.Font("Microsoft Sans Serif", 48F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblCustomerView.Location = new System.Drawing.Point(68, 71);
             this.lblCustomerView.Name = "lblCustomerView";
-            this.lblCustomerView.Size = new System.Drawing.Size(282, 73);
+            this.lblCustomerView.Size = new System.Drawing.Size(319, 73);
             this.lblCustomerView.TabIndex = 1;
-            this.lblCustomerView.Text = "P - 1000";
+            this.lblCustomerView.Text = "P - 10000";
             // 
             // CustomerView
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor = System.Drawing.SystemColors.ActiveCaption;
             this.ClientSize = new System.Drawing.Size(432, 196);
             this.Controls.Add(this.lblCustomerView);
             this.Controls.Add(this.label1);
