@@ -13,6 +13,9 @@ namespace QueuingForm
 {
     public partial class CashierWindowQueue : Form
     {
+
+        public CustomerView customerView = null;
+
         public CashierWindowQueue()
         {
             InitializeComponent();
@@ -57,6 +60,16 @@ namespace QueuingForm
             {
                 string nextNumber = CashierClass.CashierQueue.Dequeue();
                 DisplayCahierQueue(CashierClass.CashierQueue);
+
+                if (customerView == null)
+                {
+                    customerView = new CustomerView();
+                    customerView.Show();
+                }
+
+                customerView.SetCustomerViewText(CashierClass.CashierQueue.Count > 0 
+                    ? CashierClass.CashierQueue.Peek() 
+                    : "None");
             }
             else
             {

@@ -16,6 +16,15 @@ namespace QueuingForm
         {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
+
+            QueuingForm queuingForm = new QueuingForm();
+            CashierWindowQueue cashierForm = new CashierWindowQueue();
+
+            cashierForm.Show();
+
+            // run the main form (student side)
+            Application.Run(queuingForm);
+
             Application.Run(new QueuingForm());
         }
     }
